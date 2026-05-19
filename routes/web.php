@@ -1,0 +1,15 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::get('/docs', function () {
+    return view('documentation');
+});
+
+Route::get('/support', function () {
+    return view('support');
+});
